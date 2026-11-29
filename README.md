@@ -25,12 +25,11 @@ Run Andrej Karpathy's [`llama2.c`](https://github.com/karpathy/llama2.c) (`stori
 
 ## File structure
 
-esp32c3-tinyllama/
+esp32c3llama2/
 ├── ESP32-C3-stories260k/
 │   ├── ESP32-C3-stories260k.ino
 │   ├── stories260K.h
 │   └── tok512.h
-├── scripts/
-│   └── bin2h.py
+|
 └── README.md
 
