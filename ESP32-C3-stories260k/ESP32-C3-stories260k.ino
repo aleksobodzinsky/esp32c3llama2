@@ -1,4 +1,4 @@
-// ESP32-C3 Llama2.c stories260k (512-token context via int16 KV cache)
+// ESP32-C3 Llama2.c stories260k
 
 #include <Arduino.h>
 #include <math.h>
