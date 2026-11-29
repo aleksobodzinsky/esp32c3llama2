@@ -22,3 +22,15 @@ Run Andrej Karpathy's [`llama2.c`](https://github.com/karpathy/llama2.c) (`stori
    - **Flash Mode / Freq:** `QIO` / `80MHz`
    - **USB CDC On Boot:** `Enabled`
 2. Upload and open the **Serial Monitor** at **115200 baud** (`Newline` line ending).
+
+## File structure
+
+esp32c3-tinyllama/
+├── ESP32-C3-stories260k/
+│   ├── ESP32-C3-stories260k.ino
+│   ├── stories260K.h
+│   └── tok512.h
+├── scripts/
+│   └── bin2h.py
+└── README.md
+
