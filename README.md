@@ -3,7 +3,7 @@
 Run Andrej Karpathy's [`llama2.c`](https://github.com/karpathy/llama2.c) (`stories260K`) natively on an **ESP32-C3** (400 KB SRAM, no PSRAM) using the Arduino IDE.
 
 ## Highlights
-- **Zero External Storage / Filesystem:** Model weights (~1.04 MB) and tokenizer (~4 KB) are embedded as `alignas(4)` `const` C headers and streamed directly from Flash (`.rodata`).
+- **Zero External Storage / Filesystem:** Model weights (~1.04 MB) and tokenizer (~38 KB) are embedded as `alignas(4)` `const` C headers and streamed directly from Flash (`.rodata`).
 - **`int16` Quantized KV Cache:** Cuts KV cache SRAM usage in half (`Q10` fixed-point), enabling a 192-token context window with ~150 KB of free heap remaining.
 - **Full On-Device BPE Tokenizer & Sampler:** Supports custom story prompts over Serial with configurable temperature sampling.
 
